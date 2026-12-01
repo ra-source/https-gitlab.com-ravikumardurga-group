@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/sitemap.xml

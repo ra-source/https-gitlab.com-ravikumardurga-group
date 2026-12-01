@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{Host a website for free with GitHub Pages}</title>
+    <link>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/</link>
+    <description>Recent writing from {Host a website for free with GitHub Pages}</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>{post title #1}</title>
+      <link>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-29-post-1/</link>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-29-post-1/</guid>
+      <description>&lt;p&gt;{opening paragraph}&lt;/p&gt;
+&lt;h2 id=&quot;section-heading&quot;&gt;{section heading}&lt;/h2&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>{post title #2}</title>
+      <link>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-28-post-2/</link>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-28-post-2/</guid>
+      <description>&lt;p&gt;{opening paragraph}&lt;/p&gt;
+&lt;h2 id=&quot;section-heading&quot;&gt;{section heading}&lt;/h2&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>{post title #3}</title>
+      <link>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-27-post-3/</link>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-27-post-3/</guid>
+      <description>&lt;p&gt;{opening paragraph}&lt;/p&gt;
+&lt;h2 id=&quot;section-heading&quot;&gt;{section heading}&lt;/h2&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>{post title #4}</title>
+      <link>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-26-post-4/</link>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://ra-source.github.io/https-gitlab.com-ravikumardurga-group/post/2026-11-26-post-4/</guid>
+      <description>&lt;p&gt;{opening paragraph}&lt;/p&gt;
+&lt;h2 id=&quot;section-heading&quot;&gt;{section heading}&lt;/h2&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;
+&lt;p&gt;{paragraph}&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
