@@ -6,10 +6,10 @@
 # Replace each {placeholder} with your own text.
 # ---------------------------------------------------------------------------
 
-title = "{your name}"                   # the big heading and page titles
-brand = "{yourdomain.com}"              # text in the top-left corner
-author = "{your name}"                  # footer and page metadata
-role = "{your role}"
+title = "{Host a website for free with GitHub Pages}"                   # the big heading and page titles
+brand = "{ravikumardurga.com}"              # text in the top-left corner
+author = "{Ravikumar Nagaraja}"                  # footer and page metadata
+role = "{Lead Cloud Database Architect / Engineering Leader}"
 description = "{one-sentence description of you, for search engines and link previews}"
 language = "en"
 
