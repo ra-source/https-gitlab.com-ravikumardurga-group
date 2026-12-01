@@ -1,0 +1,143 @@
+# ---------------------------------------------------------------------------
+# site.toml
+# Everything about the site except posts and pages lives in this file.
+# Posts go in posts/, other pages (like About) go in pages/,
+# and images and files go in static/.
+# Replace each {placeholder} with your own text.
+# ---------------------------------------------------------------------------
+
+title = "{your name}"                   # the big heading and page titles
+brand = "{yourdomain.com}"              # text in the top-left corner
+author = "{your name}"                  # footer and page metadata
+role = "{your role}"
+description = "{one-sentence description of you, for search engines and link previews}"
+language = "en"
+
+# Where the site lives. GitHub Actions fills this in when it publishes,
+# so you only need it for a custom domain or a different host.
+base_url = "https://example.com/"
+
+avatar = "img/avatar.svg"               # a square image; shown as a circle
+favicon = "img/favicon.svg"
+share_image = ""                        # optional PNG or JPG for link previews
+# copyright_start = 2020                # footer shows "© 2020–this year" when set
+
+# The paragraph under your name. Markdown works here.
+intro = "{brief description}"
+
+# The small rounded labels under the intro.
+focus = ["{focus area #1}", "{focus area #2}", "{focus area #3}", "{focus area #4}"]
+
+# Buttons under the intro. "primary = true" makes one green.
+[[buttons]]
+label = "{primary button}"
+url = "#"
+primary = true
+
+[[buttons]]
+label = "Projects"
+url = "projects/"
+
+[[buttons]]
+label = "About me"
+url = "about/"
+
+# Top navigation. "section" highlights the link on matching pages.
+[[menu]]
+name = "Writing"
+url = "post/"
+section = "writing"
+
+[[menu]]
+name = "Projects"
+url = "projects/"
+section = "projects"
+
+[[menu]]
+name = "About"
+url = "about/"
+section = "about"
+
+# Home page and listing settings
+posts_on_home = 4
+projects_on_home = 4
+pager_size = 10
+writing_lede = "{one line about your writing}"
+build_future = true                     # false holds future-dated posts until their date
+
+# Optional extras. Leave blank to turn off.
+cloudflare_token = ""                   # Cloudflare Web Analytics beacon token
+google_site_verification = ""
+
+# ---------------------------------------------------------------------------
+# Projects: cards on the home page (first few) and on /projects/.
+# The first link is where the project's name points.
+# ---------------------------------------------------------------------------
+
+[projects_page]
+lede = "{one line about your projects}"
+note = ""                               # optional Markdown shown under the cards
+
+[[projects]]
+name = "{project #1}"
+kind = "{project type}"
+summary = "{one or two sentences about project #1}"
+tags = ["{tag}", "{tag}", "{tag}"]
+  [[projects.links]]
+  label = "{link #1}"
+  url = "#"
+  [[projects.links]]
+  label = "{link #2}"
+  url = "#"
+
+[[projects]]
+name = "{project #2}"
+kind = "{project type}"
+summary = "{one or two sentences about project #2}"
+tags = ["{tag}", "{tag}", "{tag}"]
+  [[projects.links]]
+  label = "{link #1}"
+  url = "#"
+  [[projects.links]]
+  label = "{link #2}"
+  url = "#"
+
+[[projects]]
+name = "{project #3}"
+kind = "{project type}"
+summary = "{one or two sentences about project #3}"
+tags = ["{tag}", "{tag}", "{tag}"]
+  [[projects.links]]
+  label = "{link #1}"
+  url = "#"
+  [[projects.links]]
+  label = "{link #2}"
+  url = "#"
+
+[[projects]]
+name = "{project #4}"
+kind = "{project type}"
+summary = "{one or two sentences about project #4}"
+tags = ["{tag}", "{tag}", "{tag}"]
+  [[projects.links]]
+  label = "{link #1}"
+  url = "#"
+  [[projects.links]]
+  label = "{link #2}"
+  url = "#"
+
+# ---------------------------------------------------------------------------
+# Footer links, in this order. An RSS link is added automatically.
+# ---------------------------------------------------------------------------
+
+[[social]]
+name = "{link #1}"
+url = "#"
+
+[[social]]
+name = "{link #2}"
+url = "#"
+
+[[social]]
+name = "{link #3}"
+url = "#"

@@ -1,0 +1,52 @@
+name: Build site
+
+# On every push to main: build the site and commit the result to the
+# gh-pages branch. GitHub Pages serves that branch.
+# One-time setup: Settings > Pages > Source: "Deploy from a branch", gh-pages.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # Work out the site's address so links are right:
+      # a custom domain (static/CNAME), you.github.io, or you.github.io/repo.
+      - name: Build
+        run: |
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          repo="${GITHUB_REPOSITORY#*/}"
+          if [ -f static/CNAME ]; then
+            base="https://$(tr -d '[:space:]' < static/CNAME)/"
+          elif [ "${repo,,}" = "$owner.github.io" ]; then
+            base="https://$owner.github.io/"
+          else
+            base="https://$owner.github.io/$repo/"
+          fi
+          python build.py --base-url "$base"
+
+      - name: Commit to gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "$GITHUB_ACTOR"
+          git config user.email "$GITHUB_ACTOR_ID+$GITHUB_ACTOR@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Build site from ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" gh-pages
